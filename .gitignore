@@ -1,0 +1,29 @@
+# Environment & Secret Credentials
+.env
+.env.local
+*.env
+!env.example
+!.env.example
+
+# Python Caches & Virtual Envs
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+build/
+dist/
+*.egg-info/
+
+# Cache & Local Storage
+.cache/
+outputs/*.md
+!outputs/README.md
+
+# IDE & Operating System Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
